@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",         // source folder
+    "outDir": "./dist",         // compiled JS output
+    "module": "nodenext",
+    "target": "esnext",
+    "types": ["node"],
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true
+  }
+}
